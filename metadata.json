@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EcoKaizen AI",
+  "description": "An AI-powered corporate sustainability platform to drive energy saving, visualize costs, and generate continuous improvement (Kaizen) strategies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
